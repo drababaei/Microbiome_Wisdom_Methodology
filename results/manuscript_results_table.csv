@@ -1,0 +1,5 @@
+"Analysis","Metric","Value","P_value","Significance"
+"Alpha Diversity","Pearson r",-0.175,0.707,"NS"
+"Beta Diversity (PERMANOVA)","R-squared",0.095,0.906,"NS"
+"PCoA1 Correlation","Pearson r",-0.23,0.62,"NS"
+"PCoA2 Correlation","Pearson r",-0.253,0.584,"NS"

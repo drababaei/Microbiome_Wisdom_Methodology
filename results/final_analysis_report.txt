@@ -1,0 +1,23 @@
+MICROBIOME-WISDOM STUDY FINAL REPORT
+=====================================
+Date: 2025-09-18
+Sample size: 7
+
+ALPHA DIVERSITY RESULTS:
+Shannon vs Wisdom correlation: r = -0.175 , p = 0.707
+
+BETA DIVERSITY RESULTS:
+PERMANOVA R-squared: 0.095
+PERMANOVA p-value: 0.906
+PCoA1 vs Wisdom: r = -0.23 , p = 0.62
+PCoA2 vs Wisdom: r = -0.253 , p = 0.584
+NMDS stress value: 0.037
+
+CONCLUSION:
+No significant relationships found between gut microbiome
+characteristics and wisdom scores in this dataset.
+
+LIMITATIONS:
+- Small sample size (n = 7)
+- Exploratory analysis
+- Results require validation in larger cohorts
